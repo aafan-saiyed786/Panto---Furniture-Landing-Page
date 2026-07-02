@@ -174,7 +174,7 @@ body{
     margin-top:10px;
 }
 
-.color{
+/* .color{
 
     position:absolute;
 
@@ -183,7 +183,7 @@ body{
     left:clamp(-20px,-5vw,-85px);
 
     bottom:clamp(-20px,-4vw,-55px);
-}
+} */
 
 /* ===========================
    SUB TITLE
@@ -332,14 +332,14 @@ body{
     width:min(100%,340px);
 }
 
-.color{
+/* .color{
 
     width:70px;
 
     left:-18px;
 
     bottom:-25px;
-}
+} */
 
 }
 
@@ -401,14 +401,14 @@ body{
     height:36px;
 }
 
-.color{
+/* .color{
 
     width:55px;
 
     left:-10px;
 
     bottom:-18px;
-}
+} */
 
 }
 
